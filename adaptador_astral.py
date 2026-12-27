@@ -5,11 +5,11 @@ import json
 # --- DADOS DO HARDWARE ---
 # O ID 01 é o seu PIV AUTH que vimos no pkcs11-tool
 PKCS11_LIB = '/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so'
-URI_YUBI = f'pkcs11:module={PKCS11_LIB};token=Mickey;id=%01;pin-value=R7m2k9Xq'
+URI_YUBI = f'pkcs11:module={PKCS11_LIB};token=Mickey;id=%01;pin-value=SUA_SENHA_AQUI'
 
 # --- DADOS DO ITAÚ (SEUS) ---
-CLIENT_ID = '287c0549-b649-34cc-8f43-0b1072dbe8eb'
-CLIENT_SECRET = 'bd6c1adf-4e3c-4078-a369-f7c378896062'
+CLIENT_ID = 'SUA_CHAVE_AQUI'
+CLIENT_SECRET = 'SUA_CHAVE_AQUI'
 URL = "https://sts.itau.com.br/api/oauth/token"
 
 def solicitar_token():
