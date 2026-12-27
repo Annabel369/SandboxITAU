@@ -3,8 +3,8 @@ import time
 
 # Agora apontamos para o TÚNEL LOCAL que o stunnel criou
 URL_AUTH_LOCAL = "https://127.0.0.1:8443/as/token.oauth2"
-CLIENT_ID = '287c0549-b649-34cc-8f43-0b1072dbe8eb'
-CLIENT_SECRET = 'bd6c1adf-4e3c-4078-a369-f7c378896062'
+CLIENT_ID = 'SUA_CHAVE_AQUI'
+CLIENT_SECRET = 'SUA_CHAVE_AQUI'
 URL_ESP32 = 'http://192.168.100.49/view_seed?id=0'
 
 def obter_token():
