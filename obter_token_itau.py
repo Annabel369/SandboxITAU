@@ -4,8 +4,8 @@ import json
 # --- CONFIGURAÇÕES DOS ARQUIVOS QUE VOCÊ GEROU ---
 CERT_PUBLICO = "certificado_temporario.pem" 
 CHAVE_PRIVADA = "chave_itau_privada.key"
-CLIENT_ID = '287c0549-b649-34cc-8f43-0b1072dbe8eb'
-CLIENT_SECRET = 'bd6c1adf-4e3c-4078-a369-f7c378896062'
+CLIENT_ID = 'SUA_CHAVE_AQUI'
+CLIENT_SECRET = 'SUA_CHAVE_AQUI'
 
 URL_AUTH = "https://sts.itau.com.br/api/oauth/token"
 
