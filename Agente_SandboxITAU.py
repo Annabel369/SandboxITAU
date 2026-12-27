@@ -6,8 +6,8 @@ from urllib3.util import ssl_
 # --- CONFIGURAÇÕES ---
 LIB_PKCS11 = '/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so'
 TOKEN_LABEL = 'Mickey'  # O nome que apareceu no seu pkcs11-tool
-CLIENT_ID = '287c0549-b649-34cc-8f43-0b1072dbe8eb'
-CLIENT_SECRET = 'bd6c1adf-4e3c-4078-a369-f7c378896062'
+CLIENT_ID = 'SUA_CHAVE_AQUI'
+CLIENT_SECRET = 'SUA_CHAVE_AQUI'
 TXID = '7978c0c97ea847e78e8849634473c1f1'
 URL_ESP32 = 'http://192.168.100.49/view_seed?id=0'
 
